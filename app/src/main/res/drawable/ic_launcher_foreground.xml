@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Background circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0"/>
+    <!-- Checkmark icon representing attendance -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M45,58L38,51L35,54L45,64L73,36L70,33Z"/>
+    <!-- Calendar/document lines -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M35,42h38v3h-38z"/>
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M35,48h20v2h-20z"/>
+</vector>
